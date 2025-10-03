@@ -7,7 +7,6 @@ export default function Features() {
             texts={["Keep your books more organized", "Walk you through the ins and outs of prioritizing focus", "Making meetings more productive", "Keep track of every important item"]}
         />,
 
-
         <Feature titles={["TE", "TF", "TH", "TG"]}/>,
         <Feature titles={["TI", "TV", "TP", "TW"]}/>,
         <Feature titles={["TN", "TU", "TY", "TZ"]}/>,
