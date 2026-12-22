@@ -1,0 +1,11 @@
+:root {
+    --bg: #f9fafb;
+    --text: black;
+    --primary: white;
+}
+
+:root[data-theme="dark"] {
+    --bg: #010626;
+    --text: white;
+    --primary: #022859;
+}
